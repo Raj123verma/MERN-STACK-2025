@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form action="/submit" method="post">
+    Name: <input type="text" name="fullname"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Password: <input type="password" name="password"><br><br>
+    Gender:
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <br><br>
+    Country:
+    <select name="country">
+        <option value="india">India</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+    </select>
+    <br><br>
+    Message:<br>
+    <textarea name="message" rows="4" cols="30"></textarea>
+    <br><br>
+    
+    <input type="submit" value="Submit" href="https://glauniversity.in:8085/">
+   
+</form>
+
+</body>
+</html>
